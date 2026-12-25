@@ -1,0 +1,442 @@
+{
+  "/_next/static/chunks/0bqaeok8cmffb.js": {
+    "url": "https://nousai.site/_next/static/chunks/0bqaeok8cmffb.js",
+    "local": "_next/static/chunks/0bqaeok8cmffb.js",
+    "status": "saved",
+    "bytes": 220590,
+    "sha256": "025f63155e9f02b36c89adf0e7169fb0f0c54d41c3b9abcb0020e0c7cd5254eb",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:45+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/0cz1d0mv5g_q7.js": {
+    "url": "https://nousai.site/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "local": "_next/static/chunks/0cz1d0mv5g_q7.js",
+    "status": "saved",
+    "bytes": 112594,
+    "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:46+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/0f5_9kes3osf8.js": {
+    "url": "https://nousai.site/_next/static/chunks/0f5_9kes3osf8.js",
+    "local": "_next/static/chunks/0f5_9kes3osf8.js",
+    "status": "saved",
+    "bytes": 66578,
+    "sha256": "7bd0c8220dcc31db1f62fcdbc878db24d4b68a38f112e139beb58762674de406",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:47+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/0gdm15nz48elq.js": {
+    "url": "https://nousai.site/_next/static/chunks/0gdm15nz48elq.js",
+    "local": "_next/static/chunks/0gdm15nz48elq.js",
+    "status": "saved",
+    "bytes": 16757,
+    "sha256": "9d1fddcacfdd3ee3f142b22e0d6d420da5dac9c0e15d083a8bb2ea7cfbec1b17",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:48+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/0n76-cxl-oo9p.js": {
+    "url": "https://nousai.site/_next/static/chunks/0n76-cxl-oo9p.js",
+    "local": "_next/static/chunks/0n76-cxl-oo9p.js",
+    "status": "saved",
+    "bytes": 355994,
+    "sha256": "ec0005b15432bfa2f36d4ccba3e7383c753d2becf996dd94953000fc88feb0e4",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:49+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/0yrdleb5_-rb9.js": {
+    "url": "https://nousai.site/_next/static/chunks/0yrdleb5_-rb9.js",
+    "local": "_next/static/chunks/0yrdleb5_-rb9.js",
+    "status": "saved",
+    "bytes": 4879,
+    "sha256": "17bab405d323d869ac24b7a3b7fc02c4eb3374282c06deee710a7727813f36c9",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:50+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/17fms_jsrb1ne.js": {
+    "url": "https://nousai.site/_next/static/chunks/17fms_jsrb1ne.js",
+    "local": "_next/static/chunks/17fms_jsrb1ne.js",
+    "status": "saved",
+    "bytes": 30433,
+    "sha256": "b4585bb68dab3247a7634563585d368f835276e5d64430e18dabc4bc1d4e8e64",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:51+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/1qhg6h9y9z7pf.js": {
+    "url": "https://nousai.site/_next/static/chunks/1qhg6h9y9z7pf.js",
+    "local": "_next/static/chunks/1qhg6h9y9z7pf.js",
+    "status": "saved",
+    "bytes": 160507,
+    "sha256": "b72d691c27df59e4d95125693fd8f920ac67b1e2ad97fa4aec955c1fee6987fa",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:52+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/25rpo4smdaw7l.js": {
+    "url": "https://nousai.site/_next/static/chunks/25rpo4smdaw7l.js",
+    "local": "_next/static/chunks/25rpo4smdaw7l.js",
+    "status": "saved",
+    "bytes": 38879,
+    "sha256": "831fad20db89d576a19be80f6ad1ef4997a76db83cdd51e0178127f603e10a49",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:52+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/2892tcr__wmyj.js": {
+    "url": "https://nousai.site/_next/static/chunks/2892tcr__wmyj.js",
+    "local": "_next/static/chunks/2892tcr__wmyj.js",
+    "status": "saved",
+    "bytes": 187580,
+    "sha256": "f680876500dbba432dc7756aec84cb15b2136f3b57609788549a6420d612d64f",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:53+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/2_1mc84f1ajcg.js": {
+    "url": "https://nousai.site/_next/static/chunks/2_1mc84f1ajcg.js",
+    "local": "_next/static/chunks/2_1mc84f1ajcg.js",
+    "status": "saved",
+    "bytes": 229167,
+    "sha256": "bea4782de41ece24867657f52f16246b26e353f1e00977bdf647f2f2924461be",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:55+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/32xt5rln63u0f.js": {
+    "url": "https://nousai.site/_next/static/chunks/32xt5rln63u0f.js",
+    "local": "_next/static/chunks/32xt5rln63u0f.js",
+    "status": "saved",
+    "bytes": 71479,
+    "sha256": "13cc1ccfb47032764aed543237203dcfe42d0397606a976c81184f3d5c650fec",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:55+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/37iqnemg7s-h5.js": {
+    "url": "https://nousai.site/_next/static/chunks/37iqnemg7s-h5.js",
+    "local": "_next/static/chunks/37iqnemg7s-h5.js",
+    "status": "saved",
+    "bytes": 13686,
+    "sha256": "6ea9afa67dc11977062f2cb772c983e2d94c4a9cf97ccbce5cab20357eb05d3a",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:56+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/3_jbz8l9yn99y.js": {
+    "url": "https://nousai.site/_next/static/chunks/3_jbz8l9yn99y.js",
+    "local": "_next/static/chunks/3_jbz8l9yn99y.js",
+    "status": "saved",
+    "bytes": 24669,
+    "sha256": "5f31ec2df788000d68d9341cc2638d892d175c330ee04be8a854818ba7e02f0a",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:57+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/3m2e-q72nfv-s.js": {
+    "url": "https://nousai.site/_next/static/chunks/3m2e-q72nfv-s.js",
+    "local": "_next/static/chunks/3m2e-q72nfv-s.js",
+    "status": "saved",
+    "bytes": 27507,
+    "sha256": "b07617e3d5261a318d981fa57047f0d8e6f9e475ffd4978c560606d2ee1e5ad8",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:58+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/3wfyej2-qmr9z.js": {
+    "url": "https://nousai.site/_next/static/chunks/3wfyej2-qmr9z.js",
+    "local": "_next/static/chunks/3wfyej2-qmr9z.js",
+    "status": "saved",
+    "bytes": 34804,
+    "sha256": "0af7af3ee08808bd4a32b56695ccf96e45f102e62a9f3630551678adba893321",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:58+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/421c_el12128q.js": {
+    "url": "https://nousai.site/_next/static/chunks/421c_el12128q.js",
+    "local": "_next/static/chunks/421c_el12128q.js",
+    "status": "saved",
+    "bytes": 14049,
+    "sha256": "bdeddf661477be4a9f02d45478add5b40fca5dbc1bf47fa26525b5b1500ad0ff",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:45:59+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/turbopack-077hmtqrhcoji.js": {
+    "url": "https://nousai.site/_next/static/chunks/turbopack-077hmtqrhcoji.js",
+    "local": "_next/static/chunks/turbopack-077hmtqrhcoji.js",
+    "status": "saved",
+    "bytes": 11199,
+    "sha256": "3f0ba0c36a0758d76b55b6717fd77e65f46ae1295bb22fa441476e1eb7854d51",
+    "contentType": "application/javascript; charset=UTF-8",
+    "fetched": "2026-12-25T06:46:00+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/0zjbg4lhc22s8.css": {
+    "url": "https://nousai.site/_next/static/chunks/0zjbg4lhc22s8.css",
+    "local": "_next/static/chunks/0zjbg4lhc22s8.css",
+    "status": "saved",
+    "bytes": 5040,
+    "sha256": "8c93a98a6f34290e54cc6b9b4a045f7e9cd25e8354852889d59b277eb65a9085",
+    "contentType": "text/css; charset=UTF-8",
+    "fetched": "2026-12-25T06:46:01+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/1_pmcyslnejg-.css": {
+    "url": "https://nousai.site/_next/static/chunks/1_pmcyslnejg-.css",
+    "local": "_next/static/chunks/1_pmcyslnejg-.css",
+    "status": "saved",
+    "bytes": 216765,
+    "sha256": "8762112018ef096a85276a5f5644bee098b4712e75741572097559b6f1605d47",
+    "contentType": "text/css; charset=UTF-8",
+    "fetched": "2026-12-25T06:46:02+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/chunks/1pb8j7m_v2ak-.css": {
+    "url": "https://nousai.site/_next/static/chunks/1pb8j7m_v2ak-.css",
+    "local": "_next/static/chunks/1pb8j7m_v2ak-.css",
+    "status": "saved",
+    "bytes": 18631,
+    "sha256": "74cb2c477509e7ceb451e2d7bcf430d24757925523ed6a3553b56f2150ace5db",
+    "contentType": "text/css; charset=UTF-8",
+    "fetched": "2026-12-25T06:46:02+00:00",
+    "declaredLength": null
+  },
+  "/_next/static/media/07935285219a259d-s.1qq4vpdcun5oj.woff2": {
+    "url": "https://nousai.site/_next/static/media/07935285219a259d-s.1qq4vpdcun5oj.woff2",
+    "local": "_next/static/media/07935285219a259d-s.1qq4vpdcun5oj.woff2",
+    "status": "saved",
+    "bytes": 14900,
+    "sha256": "6129fc8571c3e0cb0a4c41f5160c974a843b055009dc4ad8858bd808e18a2d86",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:03+00:00",
+    "declaredLength": "14900"
+  },
+  "/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2": {
+    "url": "https://nousai.site/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+    "local": "_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+    "status": "saved",
+    "bytes": 23108,
+    "sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:04+00:00",
+    "declaredLength": "23108"
+  },
+  "/_next/static/media/2a04751c893bf294-s.1rgnod-3esatf.woff2": {
+    "url": "https://nousai.site/_next/static/media/2a04751c893bf294-s.1rgnod-3esatf.woff2",
+    "local": "_next/static/media/2a04751c893bf294-s.1rgnod-3esatf.woff2",
+    "status": "saved",
+    "bytes": 14712,
+    "sha256": "745994b5cd950ec201b66526375f057d540847cccfc70f4f24f5f571d26d3923",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:05+00:00",
+    "declaredLength": "14712"
+  },
+  "/_next/static/media/2bb852295097cd96-s.2dbetqa9o8jxf.woff2": {
+    "url": "https://nousai.site/_next/static/media/2bb852295097cd96-s.2dbetqa9o8jxf.woff2",
+    "local": "_next/static/media/2bb852295097cd96-s.2dbetqa9o8jxf.woff2",
+    "status": "saved",
+    "bytes": 5892,
+    "sha256": "d67e4a94ba498635f764ddca7d1ec4271f5642f032eb24b426764480f66f8497",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:06+00:00",
+    "declaredLength": "5892"
+  },
+  "/_next/static/media/4f6667dd39116621-s.3p2_lha1f2xer.woff2": {
+    "url": "https://nousai.site/_next/static/media/4f6667dd39116621-s.3p2_lha1f2xer.woff2",
+    "local": "_next/static/media/4f6667dd39116621-s.3p2_lha1f2xer.woff2",
+    "status": "saved",
+    "bytes": 7252,
+    "sha256": "b7a545bbb08256bd809f11cfe66d88da3e22d169ea4407737b1ef0ec1ed3d791",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:07+00:00",
+    "declaredLength": "7252"
+  },
+  "/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2": {
+    "url": "https://nousai.site/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+    "local": "_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+    "status": "saved",
+    "bytes": 29288,
+    "sha256": "9b6f5ff45b278c744b5f379a2c4ecbaf858a842b8eaf82ac8d21b699ca16c608",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:07+00:00",
+    "declaredLength": "29288"
+  },
+  "/_next/static/media/6e342921ee4dcd9d-s.2tuy5pz7dlieh.woff2": {
+    "url": "https://nousai.site/_next/static/media/6e342921ee4dcd9d-s.2tuy5pz7dlieh.woff2",
+    "local": "_next/static/media/6e342921ee4dcd9d-s.2tuy5pz7dlieh.woff2",
+    "status": "saved",
+    "bytes": 12872,
+    "sha256": "75b3bedbebc35f347c0ae3b416aa871941555357e7b0f83767eb5987875589ed",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:08+00:00",
+    "declaredLength": "12872"
+  },
+  "/_next/static/media/77814b00d5ca94a4-s.21jp631_3pja2.woff2": {
+    "url": "https://nousai.site/_next/static/media/77814b00d5ca94a4-s.21jp631_3pja2.woff2",
+    "local": "_next/static/media/77814b00d5ca94a4-s.21jp631_3pja2.woff2",
+    "status": "saved",
+    "bytes": 16540,
+    "sha256": "58a6b173d5ca1dec92166ea3c6cb1a84a4144556d10928ac14e8e6b40e4787bd",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:09+00:00",
+    "declaredLength": "16540"
+  },
+  "/_next/static/media/8bcddb47c8219945-s.1spbknb88wd48.woff2": {
+    "url": "https://nousai.site/_next/static/media/8bcddb47c8219945-s.1spbknb88wd48.woff2",
+    "local": "_next/static/media/8bcddb47c8219945-s.1spbknb88wd48.woff2",
+    "status": "saved",
+    "bytes": 14760,
+    "sha256": "9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:10+00:00",
+    "declaredLength": "14760"
+  },
+  "/_next/static/media/9eb5a876700c0028-s.1uyisp29ctx0d.woff2": {
+    "url": "https://nousai.site/_next/static/media/9eb5a876700c0028-s.1uyisp29ctx0d.woff2",
+    "local": "_next/static/media/9eb5a876700c0028-s.1uyisp29ctx0d.woff2",
+    "status": "saved",
+    "bytes": 7728,
+    "sha256": "16e1d48b6dd29eb240aec5db36184eb182933c082cd43de7f35af686d58087d2",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:11+00:00",
+    "declaredLength": "7728"
+  },
+  "/_next/static/media/GeistSerifVF-s.p.1d65i84q932xo.woff2": {
+    "url": "https://nousai.site/_next/static/media/GeistSerifVF-s.p.1d65i84q932xo.woff2",
+    "local": "_next/static/media/GeistSerifVF-s.p.1d65i84q932xo.woff2",
+    "status": "saved",
+    "bytes": 49036,
+    "sha256": "022e59b139ab2ce6962d91fe08539ea9e5f4a734d1bdffbf6fbbb9bc46921e96",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:11+00:00",
+    "declaredLength": "49036"
+  },
+  "/_next/static/media/b0c6b664fd57c2c6-s.31988l_ccedte.woff2": {
+    "url": "https://nousai.site/_next/static/media/b0c6b664fd57c2c6-s.31988l_ccedte.woff2",
+    "local": "_next/static/media/b0c6b664fd57c2c6-s.31988l_ccedte.woff2",
+    "status": "saved",
+    "bytes": 6204,
+    "sha256": "e27f657e38d52887baa3b6b2f812bef93dfdd356f0810e40edd4ee284cc7e9f6",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:12+00:00",
+    "declaredLength": "6204"
+  },
+  "/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2": {
+    "url": "https://nousai.site/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2",
+    "local": "_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2",
+    "status": "saved",
+    "bytes": 32228,
+    "sha256": "92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:13+00:00",
+    "declaredLength": "32228"
+  },
+  "/_next/static/media/f58031ded4338640-s.390ncx5urfkfu.woff2": {
+    "url": "https://nousai.site/_next/static/media/f58031ded4338640-s.390ncx5urfkfu.woff2",
+    "local": "_next/static/media/f58031ded4338640-s.390ncx5urfkfu.woff2",
+    "status": "saved",
+    "bytes": 7968,
+    "sha256": "f689f638f29fff460a2d5749edb5d5c38d7bef0389f32032d871f23fc6ebb008",
+    "contentType": "font/woff2",
+    "fetched": "2026-12-25T06:46:14+00:00",
+    "declaredLength": "7968"
+  },
+  "/voidy/nous-promo.mp4": {
+    "url": "https://nousai.site/voidy/nous-promo.mp4",
+    "local": "voidy/nous-promo.mp4",
+    "status": "saved",
+    "bytes": 6818987,
+    "sha256": "524aa65ae495551ab642c1f0a5e682cec2e955edb0becc7591896c6050cb029c",
+    "contentType": "video/mp4",
+    "fetched": "2026-12-25T06:46:21+00:00",
+    "declaredLength": "6818987"
+  },
+  "/voidy/nous-promo.jpg": {
+    "url": "https://nousai.site/voidy/nous-promo.jpg",
+    "local": "voidy/nous-promo.jpg",
+    "status": "saved",
+    "bytes": 39811,
+    "sha256": "e55d97d0891c409f0177e1b147593eac78b17b7214d46b2cc6212c604259d6d8",
+    "contentType": "image/jpeg",
+    "fetched": "2026-12-25T06:46:22+00:00",
+    "declaredLength": "39811"
+  },
+  "/voidy/worlds/temple.webp": {
+    "url": "https://nousai.site/voidy/worlds/temple.webp",
+    "local": "voidy/worlds/temple.webp",
+    "status": "saved",
+    "bytes": 20070,
+    "sha256": "0f5ac096fd803a7b73074880ea84098af9a806ae81fc78953c26dc051cd09837",
+    "contentType": "image/webp",
+    "fetched": "2026-12-25T06:46:23+00:00",
+    "declaredLength": "20070"
+  },
+  "/voidy/sky/stars.bin": {
+    "url": "https://nousai.site/voidy/sky/stars.bin",
+    "local": "voidy/sky/stars.bin",
+    "status": "saved",
+    "bytes": 149856,
+    "sha256": "2cfbc7705647e0c195cc19e6fcacad97240ccbe0b0811a6de3c32e2e8f6fdd5e",
+    "contentType": "application/octet-stream",
+    "fetched": "2026-12-25T06:46:24+00:00",
+    "declaredLength": "149856"
+  },
+  "/landing/hero-acropolis.webp": {
+    "url": "https://nousai.site/landing/hero-acropolis.webp",
+    "local": "landing/hero-acropolis.webp",
+    "status": "saved",
+    "bytes": 1474854,
+    "sha256": "8ee29f669dfb1785819e9145f8952d6930298cac7b8f902576c40bb9e264f724",
+    "contentType": "image/webp",
+    "fetched": "2026-12-25T06:46:26+00:00",
+    "declaredLength": "1474854"
+  },
+  "/landing/paper.webp": {
+    "url": "https://nousai.site/landing/paper.webp",
+    "local": "landing/paper.webp",
+    "status": "saved",
+    "bytes": 245044,
+    "sha256": "0f5b5dbe5918cb06b29d1f5100a3d943a921d7c5514fa091c1889a2c56dd44a2",
+    "contentType": "image/webp",
+    "fetched": "2026-12-25T06:46:27+00:00",
+    "declaredLength": "245044"
+  },
+  "/favicon.ico": {
+    "url": "https://nousai.site/favicon.ico",
+    "local": "favicon.ico",
+    "status": "saved",
+    "bytes": 4563,
+    "sha256": "61f2312b710a87e1f5aa7fa605ceb68ebb203a7c0503ff65172666953d387266",
+    "contentType": "image/x-icon",
+    "fetched": "2026-12-25T06:46:28+00:00",
+    "declaredLength": null
+  },
+  "/icon.png": {
+    "url": "https://nousai.site/icon.png",
+    "local": "icon.png",
+    "status": "saved",
+    "bytes": 8243,
+    "sha256": "8b233dcd4e458c6037cd81704d179a2dd4fea187a493216eae2396e842890682",
+    "contentType": "image/png",
+    "fetched": "2026-12-25T06:46:29+00:00",
+    "declaredLength": null
+  },
+  "/apple-icon.png": {
+    "url": "https://nousai.site/apple-icon.png",
+    "local": "apple-icon.png",
+    "status": "saved",
+    "bytes": 2627,
+    "sha256": "a5800c4dc06500dcf9023ea80bc7c8d912acb59890d339e71f19fedfdbe8a3cc",
+    "contentType": "image/png",
+    "fetched": "2026-12-25T06:46:30+00:00",
+    "declaredLength": null
+  }
+}

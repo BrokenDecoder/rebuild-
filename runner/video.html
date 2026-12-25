@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>voidy — full scroll recording</title>
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; height: 100%; }
+      body {
+        background: #0b0b0c; color: #f3f1ec;
+        font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 18px; padding: 24px;
+      }
+      .frame {
+        width: min(1440px, 100%);
+        border: 1px solid #2a2a2f; border-radius: 14px; overflow: hidden;
+        background: #000; box-shadow: 0 24px 80px rgba(0,0,0,.55);
+      }
+      video { display: block; width: 100%; height: auto; background: #000; }
+      .bar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: center; }
+      .bar a {
+        color: #c8a26a; text-decoration: none; font-size: 14px;
+        border: 1px solid #2a2a2f; border-radius: 999px; padding: 7px 14px;
+      }
+      .bar a:hover { border-color: #8d714a; }
+      .meta { font-size: 13px; color: #a8a49b; }
+      .meta b { color: #f3f1ec; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <video
+        id="v"
+        src="/video/voidy-scroll.webm"
+        controls
+        autoplay
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+    </div>
+    <div class="bar">
+      <span class="meta"><b>void</b> — full scroll recording · 1:01 · 1440×900 · 25 fps</span>
+      <a href="/">live rebuilt page</a>
+      <a href="https://nousai.site/team/voidy" target="_blank" rel="noreferrer">original page</a>
+    </div>
+    <script>
+      // start muted autoplay; unmute on first interaction so audio is allowed
+      const v = document.getElementById("v");
+      v.addEventListener("click", () => { v.muted = false; }, { once: true });
+    </script>
+  </body>
+</html>

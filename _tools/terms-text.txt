@@ -1,0 +1,155 @@
+Terms of Service · Nous
+nous
+ous
+Models
+Pricing
+Status
+Toggle theme
+Sign in
+Get started
+Legal
+Terms of Service
+Effective 
+December 24, 2026
+Contents
+01
+Who can use Nous
+02
+Your account and API keys
+03
+Plans, limits, credit packs and referrals
+04
+Payments, refunds and chargebacks
+05
+What you can't use Nous for
+06
+AI models and their answers
+07
+Your content
+08
+Availability
+09
+Leaving, reviews, suspension and shutting down
+10
+Liability
+11
+Disagreements, the law and changes to these terms
+12
+Contact
+These are the rules for using Nous. We've tried to write them the way we'd explain them to you in person. By using Nous you agree to them and to our 
+Privacy Policy
+. If something here doesn't sit right with you, email us at
+[email protected]
+ before you sign up or pay.
+01
+Who can use Nous
+You need to be at least 
+16
+ years old to use Nous. You can't use it if US sanctions bar us from dealing with you.
+One account per person. Your account is yours alone: don't share it, sell it, or give other people access to it or to your API keys. New accounts go through some automatic checks to keep it that way; the 
+Privacy Policy
+ explains them, and if one gets you wrong, email us.
+Don't create accounts with scripts or bots, or with throwaway email addresses. If we suspend your account, don't make another one: we may suspend any account we find linked to it, too.
+02
+Your account and API keys
+Treat your API keys like passwords. Whatever is done with your keys counts as done by you, so keep them out of public code and shared documents. If one leaks, revoke it in the console straight away; that stops it working immediately.
+We only keep a fingerprint of each key, not the key itself, so we can't show you a key again after you create it. If you lose one, make a new one.
+03
+Plans, limits, credit packs and referrals
+Nous has a free plan and paid monthly plans. Each plan comes with a usage allowance in dollars per rolling week and per rolling hour, plus a limit on requests per minute and on requests running at once. Each request costs its model's price per token, listed on the Models page. The Billing page shows your plan's numbers.
+Credit packs are one-time top-ups. Their credit is used once your plan's allowance runs out (or first, if you turn on "use credit first" on the Billing page), it doesn't expire, and it can't be transferred or turned back into money. Credit and allowances only pay for usage on Nous.
+Some models come with a subscription only, and a few only with a particular plan. The Models page marks them. Credit packs pay for usage but don't unlock these, so check what you're buying first.
+On the free plan, models with "Free" in their name need a check-in every 6 hours: type /checkin in the Nous Discord and solve the captcha our bot shows you. Your Discord account has to be connected in Settings. Solve it yourself; don't use a bot or a captcha-solving service.
+On a plan that includes some models without limits, like Unlimited, those models don't use up your allowance. The plan's limits on requests per minute and on requests running at once still apply.
+If a request is bigger than what you have left, it's turned down before it runs, and the error tells you when your allowance frees up. A long answer can take you a little past your limit; that just counts toward your allowance like any other usage.
+We may change limits over time. If we lower the limits of a plan you're paying for, we'll tell you before it happens.
+Please don't try to get around the limits, for example with extra accounts.
+Referral rewards are credit, not money. We take them back if the payment behind one is refunded or disputed, and we can take them back if the account you invited turns out to be yours or a second account of someone else's. Inviting yourself isn't allowed.
+Members who go through all of Nous Wrapped while it's open can get a one-time credit. It's given once per member, to accounts that existed before it opened, had at least one answered request that year, and aren't suspended or a second account.
+The same goes for all free credit, whether it comes from referrals, bonuses, promotions or the Earn credit links we used to offer. We can take it back, along with anything it paid for, if it was gotten by abuse: for example with tools or scripts that skip the steps to earn it, automation, extra accounts, or switching VPNs or IP addresses.
+04
+Payments, refunds and chargebacks
+Payments are handled by Whop, our payment provider, under its own terms. You'll see the price before you pay. Depending on where you are, Whop may show it in your currency and add sales tax.
+Paid plans renew every month until you cancel. You can cancel any time on the Billing page. You keep your plan until the end of the month you've paid for, then you're moved to the free plan.
+Switching to another paid plan starts it right away, and your old plan stops renewing so you're never billed twice.
+Payments go through fraud checks. Your bank may ask you to confirm a payment, and some payments get declined. If yours is declined and you think it shouldn't have been, get in touch.
+All sales are final. Plans and credit packs aren't refunded once paid, whether you've used the credit or not, and that includes a model not being what you expected. Try the free plan first, and check what a plan or pack includes before you buy.
+Two exceptions: if we charged you by mistake (twice for the same thing, say, or after you cancelled), we'll always fix it; and if the law where you live gives you a right to a refund, you keep it. For either, email 
+[email protected]
+.
+If a payment is refunded, the credit it paid for is taken back, and a refunded subscription ends.
+If you dispute a charge with your bank, we act as soon as the dispute opens, because from our side that's what a stolen card looks like. A disputed plan payment ends the plan and suspends the account. A disputed credit pack has its credit taken back, and if some of it was already spent, the account is suspended too. If the dispute is decided in our favour, pack credit comes back on its own; for a plan or a suspended account, contact us and we'll restore it.
+If something's wrong with a charge, please email us before going to your bank. A chargeback takes weeks and costs us a fee; an email usually gets it sorted the same day.
+05
+What you can't use Nous for
+Use Nous for whatever you're building: code, writing, research, and security work too, including testing systems you own or have permission to test. These aren't allowed:
+attacking, scanning or breaking into systems, networks or accounts you don't own or have permission to test;
+building or spreading malware to use against people or systems without their permission;
+scams, phishing or fraud aimed at real people;
+harassing, threatening, stalking or doxxing anyone;
+anything sexual involving minors. If we become aware of it, we close the account and report it to the National Center for Missing & Exploited Children;
+anything else that's illegal where you are or in the United States, where Nous is run;
+attacking or overloading Nous itself, getting around its limits, or using other people's accounts;
+reselling or sharing access to Nous; and
+mass-collecting what models send back through Nous to train AI models that compete with Nous or with the companies that make the models. Light distillation is fine: you can train or fine-tune your own models on replies you got while using Nous normally.
+The companies that run the models have their own rules too. Requests that break them can be refused, and could get Nous cut off, so we may act on those as well.
+06
+AI models and their answers
+AI models get things wrong. They can make things up, write insecure code, or sound sure about something false. Check what they give you before you rely on it, and be especially careful before running code or tools they wrote. What you do with an answer is up to you, and so is the responsibility for it.
+Models, and the Uncensored ones especially, can also produce content that's offensive, upsetting or dangerous to act on. It isn't our view or our advice. Replies from models marked Ads, may train can include ads placed by the service that runs them, which we don't write or check. An uncensored model doesn't change what's allowed under section 5.
+The models on Nous are run by other companies. Some run with instructions added before your request, ours or the provider's, and for a few common prompts we may answer with a fixed reply instead of asking a model; the
+Privacy Policy
+ explains this. We add, change and remove models over time, and sometimes a model goes away with little notice because its provider changed something.
+07
+Your content
+What you send to Nous and what the models send back is yours. We don't claim any rights to it. You give us permission to handle it only as far as running Nous needs: passing it to the model, sending the answer back, and storing Responses API responses when you ask for that. We don't use it to train models, though the service behind models marked Ads, may train may do so. The 
+Privacy Policy
+ covers the details.
+Only send things you have the right to share. If you think something on Nous infringes your copyright, email us and we'll look at it. We can remove replies on the updates feed and notes on invite pages that break these terms.
+08
+Availability
+Nous is a small, independent service. We work hard to keep it running, but we can't promise it'll always be up or that a particular model will always be there. When something breaks, the status page says so. The service is provided as it is, without guarantees beyond the ones in these terms.
+09
+Leaving, reviews, suspension and shutting down
+You can stop using Nous whenever you like. Cancel your plan on the Billing page, and if you want your account and its data deleted, email us from your account's address.
+If something about an account looks off, we may put it under review. You'll see a notice in the console with a few questions to answer, and requests to models are paused until we've read your answers. Then we either clear the account or suspend it.
+We can suspend or close any account at any time, for any reason. Common reasons are breaking these terms, putting Nous or other people at risk, running several accounts to get more free usage or rewards, and other abuse, but the list isn't complete. We may tell you why, but we don't have to. When we suspend an account, we stop its subscription from renewing, so you're not charged again while you can't use it. You keep the plan until the end of the month you paid for, and if the suspension is lifted you can turn renewal back on from the Billing page. If you think we got it wrong, open a ticket on our Discord or email us, and we'll look at it.
+If we close your account because you broke these terms, you don't get a refund.
+If we close your account when you haven't broken them, or if Nous shuts down, we'll refund the unused part of your paid month and what you paid for unused pack credit.
+10
+Liability
+We're not responsible for indirect losses that come from using Nous: lost profits, lost data, decisions made on a model's answer, or downtime. If we are found responsible for something, the most we'll owe is what you paid us in the 12 months before it happened.
+If someone makes a claim against us because of what you did with Nous (something you sent, something you did with an answer, or breaking these terms), you'll cover what that claim costs us.
+Nothing here takes away rights you have under the law that can't be signed away, such as consumer protection law where you live.
+11
+Disagreements, the law and changes to these terms
+If you have a problem with Nous, email us first. Before either of us goes to court, we'll both try to sort it out by email for 30 days. Either of us can still take a claim to small-claims court.
+These terms are governed by the laws of the State of Minnesota and the federal laws of the United States that apply there. If a dispute ends up in court, it goes to the state or federal courts located in Minnesota.
+When we change these terms, we update the date at the top. For changes that matter, we'll tell members in the console before they take effect. If you keep using Nous afterwards, you're agreeing to the new version; if you don't agree, you can cancel and stop using it.
+12
+Contact
+Questions about these terms, a charge, or your account: 
+[email protected]
+.
+Questions:
+[email protected]
+nous
+ous
+Frontier models behind one API key, for people who'd rather build than juggle providers.
+© 
+2026
+ Nous
+Product
+Models
+API
+Pricing
+Referrals
+Account
+Get started
+Sign in
+Console
+Status
+Company
+Terms
+Privacy
+Contact

@@ -1,0 +1,210 @@
+Privacy Policy · Nous
+nous
+ous
+Models
+Pricing
+Status
+Toggle theme
+Sign in
+Get started
+Legal
+Privacy Policy
+Effective 
+December 24, 2026
+Contents
+01
+What we collect
+02
+Cookies and browser storage
+03
+Automatic checks on new accounts
+04
+Counting visits
+05
+What we use it for
+06
+Your prompts and answers
+07
+Who else gets your information
+08
+Where it's stored
+09
+How long we keep it
+10
+Security
+11
+Your rights
+12
+Age
+13
+Changes to this policy
+14
+Contact
+Nous is an API for running AI models. This page explains what we collect, why, who else sees it, how long we keep it, and what you can do about it. We collect as little as we can to run the service, and we've tried to say plainly what that is. It covers the website, the console and the API.
+The short answer on your prompts:
+ through Chat Completions, the Messages API and the playground, we pass your prompt to the model and stream the answer back without saving either, and our logs only record things like the model and token counts. The Responses API is the one exception: it saves each turn for 30 days so conversations can continue, unless you send 
+store: false
+. The company running the model you pick does see your prompt, because it has to answer it. The details are in section 6.
+01
+What we collect
+Your account:
+ your name, email address and profile picture, from the Google or GitHub account you sign in with (we never see that password), and the ID of that Google or GitHub account so we recognise you next time. We also keep your role, any limits set on your account, and when you accepted these policies.
+Discord, if you connect it:
+ your Discord account's ID and username, so we can check that you're in the Nous Discord server, which unlocks two free models. Our bot asks Discord whether that ID is in the server, every few minutes while you use them. Connecting doesn't let us read your messages, servers or friends. Disconnect it in Settings and we delete both, along with your latest check-in.
+Check-ins on Discord:
+ when you use /checkin, our bot sends your Discord ID to Nous to see whether the account it's connected to needs a check-in, and tells it when you've solved the captcha. We keep the time of your latest check-in with your account. The bot makes the captcha itself and forgets it once you've answered, or after five minutes.
+Support tickets on Discord:
+ if you open one, our bot keeps your Discord ID and name, the topic, and what's written in that ticket. An AI model answers first, so the company running that model sees the ticket's messages, and our team can read them too. When a ticket needs a person, the bot posts a short summary of it in a private channel only our team can read, with your account's email if you gave it. In a ticket, the bot can't see your Nous account. If a message looks like it has an API key in it, the bot deletes the message and doesn't keep it, but please don't post keys.
+Purchases:
+ your plan, when it renews or ends, your credit balance, and the Whop IDs that link them to your account. Whop tells us when a payment goes through, how much it was, and when one is refunded or disputed. Your card and bank details stay with Whop; we never see them.
+API keys:
+ the name you give a key, its first few characters (so you can tell keys apart) and a one-way fingerprint of it. We can't recover a key from that. We also keep any settings you add to a key, like an expiry date, allowed models, a request limit or allowed IP addresses. A key you revoke stays in your list as revoked.
+Usage records:
+ for every request, the model, the number of tokens, what it cost, how long it took, whether it worked, when it happened and which key sent it. We also add these up per day. They power your usage page and your limits. They don't contain your prompts or the answers.
+Nous Wrapped:
+ if you open it, we store how far you got, when you started and finished, and whether its gift was paid. Your year is worked out from the usage records above. The picture you can save is made on your device and never sent to us.
+What you send to the models:
+ your prompts, files, images and tool definitions, and the answers that come back. Whether we keep any of it depends on the endpoint; see section 6.
+Updates feed and invites:
+ the emoji reactions and replies you post under updates in the console. Other members see your replies with your first name and profile picture, and see reaction counts but not who reacted. You can delete your own replies at any time; they're also deleted with the update or your account. If you write a note on your invite page, anyone who opens your invite link sees it with your first name.
+Account reviews:
+ if we review your account (see the Terms, section 9), the questions we asked and your answers. They stay with your account.
+Technical information:
+ your IP address is used briefly, in memory, for rate limiting, to slow down abuse, and to check any IP allowlist on your key. When you sign in, we also keep a scrambled, one-way version of it (a salted hash, not the address itself) to spot people making several accounts; see section 3. Our servers keep error logs, which can include request IDs, account IDs and error messages from model providers, but not your prompts or the answers. A provider's error message can occasionally quote a small part of a request. Fly.io, our hosting provider, keeps its own routine logs, which include IP addresses.
+Security records:
+ to catch abuse, we keep a record of sign-ins and refused sign-ups, of API keys being made and revoked, and of requests made with a key that doesn't work (an unknown, revoked or suspended key). Each record has the time, the account if there is one, the scrambled IP, the browser ID, and a short note such as "Google" or why a sign-up was refused. For each API key we also count how many requests come from each scrambled network, so we can tell when a key is being shared or resold. None of this includes your prompts or answers.
+Earning credit, from before it ended:
+ until December 19, 2026, members could earn credit by finishing sponsored links. We no longer offer that or collect anything for it. If you used it, we still keep, for each link, when you opened it and when it was reported finished, the scrambled IP addresses involved, your browser ID and user agent, and whether it paid. That's how we spot credit that was gotten by scripts or several accounts.
+Dev boxes, if you had one:
+ we closed them on December 22, 2026. We still have the box's size, region and server, the public SSH keys you added, and when it was made and last used. We don't look at the files on it unless you ask for them, or we need to for abuse or a legal request. How long we keep them is in section 9.
+02
+Cookies and browser storage
+We use one sign-in cookie that keeps you logged in for up to 30 days, and three short-lived ones: one that secures signing in with Google or GitHub, one that does the same when you connect Discord, and one that remembers a plan you picked before signing up so checkout can carry on afterwards. If you open someone's referral link, a cookie remembers it for 30 days so they get credit if you sign up. The person who invited you then sees your first name, when you joined, and whether your referral has counted or you've bought something, but never your email or what you use Nous for. One more cookie remembers whether the console sidebar is open, for a week.
+When you sign in with Google or GitHub, we also set a browser ID: a random code, kept for up to 2 years, that tells us which browser an account was used from. It's set even if the sign-in doesn't end up creating an account. Together with the scrambled IP above, it's how we keep to one account per person, which is what keeps the free plan free. It's only used for that, never for ads or tracking you around the web.
+Your appearance settings (theme, accent and so on) and a few small choices, like prompts you've dismissed and emoji you used recently, are saved in your own browser and never sent to us.
+Bot checks:
+ the sign-in, sign-up and invite pages load two checks that tell people from bots: Cloudflare Turnstile and hCaptcha. Both run their own code in your browser, see your IP address and browser details, and may set their own cookies, under their own privacy policies. We only use them on those pages, only to stop automated sign-ups, and we pass them your IP address when we check the result.
+Apart from those two checks, there's no advertising on the site or the console, and no third-party trackers or analytics services. Replies from models marked 
+Ads, may train
+ can contain ads placed by the service that runs them (section 6).
+03
+Automatic checks on new accounts
+To keep to one account per person, some decisions are made automatically, without a person looking first. A new account can be refused if its email address is one we already have written another way, if the browser already has an account, if it's a GitHub account less than 90 days old or with an email address from an unusual provider, if too many accounts were just made from the same network, or if the bot check fails.
+An account can also be flagged as a likely second account of someone else's. Signing up from a network another account used in the last 30 days is enough for that flag, so on a shared network like a school or office it can be wrong. A flagged account can't get referral rewards (including ones already given), and it may be reviewed or suspended. Only a few new accounts can be made from one network in an hour. If a check got you wrong, email 
+[email protected]
+and a person will look at it.
+04
+Counting visits
+To know how many people use Nous, our own server counts page visits. For each page you open it keeps the page's address (with any referral or gift code removed), the website or campaign that linked you here if there was one, and whether you're on a computer, phone or tablet. To count each visitor once a day without a cookie, it also keeps a scrambled code made from your IP address and browser that changes every day, so it can't be used to follow you from one day to the next or to find your IP address. If you're signed in, we note that you were active that day. None of this goes to anyone else, and if your browser sends Do Not Track or Global Privacy Control, nothing is counted.
+05
+What we use it for
+Running Nous: signing you in, checking API keys, and sending your requests to the models.
+Enforcing rate limits and token allowances, and keeping the service reliable.
+Handling payments, refunds and chargebacks.
+Preventing abuse and enforcing our
+Terms
+, which can include reviewing your account and contacting you about it.
+Showing you your own usage.
+We don't sell your information, and we don't use your prompts or answers to train models. The one exception isn't ours: see models marked 
+Ads, may train
+ in section 6.
+06
+Your prompts and answers
+Chat Completions, the Messages API and the playground:
+ Nous passes your request to the model and streams the answer back. We don't store either.
+Responses API:
+ like OpenAI's, it stores responses by default so you can continue a conversation with 
+previous_response_id
+ or fetch a response later. A stored response holds that turn's input and output, except inline images and files, which we don't keep. Send 
+store: false
+ if you don't want a response stored. You can delete a stored response through the API at any time; that deletes that one turn. A stored conversation is deleted automatically 30 days after its latest turn. Backups can hold it a few weeks longer (section 9).
+What gets added to your request:
+ some models run with instructions added before your prompt. On some they're ours (that's how the Uncensored models work), on others the provider adds its own. You don't see those instructions and you don't pay for them. For a few common prompts we may answer with a fixed reply we wrote, without sending the prompt to a model at all.
+The companies that run the models
+ receive your prompts so they can answer them. They handle them under their own terms and privacy policies, which may let them keep data for a while, for example to catch abuse. So don't send other people's personal information, or anything you're not allowed to share, unless you're comfortable with that.
+Models marked Ads, may train:
+ these are free because a third-party service runs them and pays for that with ads. Replies can include ads, and that service may use what you send to train its models. Your prompts only go there if you pick one of these models; no other model ever falls back to it. Don't send them anything private.
+Who at Nous can see it:
+ the people who run Nous can access the database when they need to: to fix something you reported, to investigate abuse, or because the law requires it. We don't read stored conversations for any other reason.
+07
+Who else gets your information
+Only the companies that help us run Nous, and only what each one needs:
+The companies that run the models
+ get the content of your requests, to answer them.
+Fly.io
+ hosts Nous and its database, so everything described above is stored on its servers.
+Google
+ stores our database backups: every six hours we save a copy of the whole database to a private Google Drive folder that only we can open. Email you send us is also handled by Google.
+Whop
+ processes payments under its own privacy policy. When you buy something, it receives your Nous account ID along with the details you give it directly.
+Cloudflare and hCaptcha
+ run the bot checks on the sign-in, sign-up and invite pages, and get your IP address and browser details.
+Discord
+, if you connect it. You sign in on Discord's own page; it tells us your account's ID and username, and our bot asks it whether that account is in the Nous server. If you open a support ticket there, Discord stores that conversation under its own privacy policy.
+Scaleway (Paris) and OVHcloud (Montréal)
+ store the files from dev boxes, which are now closed, until they're deleted.
+Beyond that, we'd only share information if the law requires it, to protect people's safety or the service, or if Nous is handed over to a new operator, who would have to keep to this policy. If we get a legal request for your information, we only hand over what it actually covers, and we tell you unless we're not allowed to.
+08
+Where it's stored
+Nous is run from the United States. Fly.io's and Google's servers and the companies that run the models may be in other countries too, so your information can be stored and processed outside the country you live in, where local courts and authorities may be able to access it. Files from a dev box are in France (Paris) or Canada (Montréal), whichever region you picked.
+09
+How long we keep it
+Account details, API key records, usage records, browser IDs, notifications, review answers, referral records and how far you got in Nous Wrapped: as long as your account exists.
+Scrambled IP records: we stop using them 30 days after you last signed in from that network, and clear them out regularly after that.
+Stored Responses API conversations: 30 days after their latest turn, or sooner if you delete them or your account.
+Purchase, refund and chargeback records: Whop keeps them as tax and accounting law requires. Our copies go with your account.
+Sign-in sessions: up to 30 days, or until you sign out.
+Discord support tickets: our bot deletes its copy of the messages 30 days after the ticket closes. The thread itself stays on Discord, visible to you and our team, until someone deletes it, and so does the summary our team got. Ask us and we'll delete both.
+Security records and per-key network counts: 90 days. Records from the old Earn credit links: each link's record stays with your account, and the event log behind it is deleted after 90 days.
+Page visit counts: one year. The days you were active stay with your account.
+Files from dev boxes: Montréal boxes until December 25, 2026, then they're deleted for good. Paris boxes are on a server we can't reach right now, so their files stay there until we can get to it. There are no backups of either.
+Our server error logs: a short time, then they're overwritten. Fly.io's logs: as long as Fly.io keeps them.
+Backups: each one is kept for about a week, then sits in Google Drive's trash for up to 30 more days before Google removes it. So something that's been deleted, or a conversation that expired, can still be in a backup for up to about five weeks. We only use backups to bring the service back after a failure.
+Suspended accounts: if an account we suspended is deleted, we keep a scrambled, one-way version (a salted hash) of its email address and of the browser IDs it used, so the same person can't sign up again. They can't be turned back into the email or browser ID, and we only use them to check new sign-ups. We keep them for as long as the suspension stands.
+When your account is deleted, its keys, usage records, stored responses and everything else tied to it go with it, apart from the backups above, which age out on their own, and, for suspended accounts, the scrambled markers above. Deleting an account is done by hand, so email us to ask for it.
+10
+Security
+API keys are stored only as one-way fingerprints, all traffic is encrypted with HTTPS, and only admins can reach the admin tools and the backups. No system is perfectly secure, though. If you think a key or your account has been compromised, revoke the key in the console and email us.
+If a breach could affect you, we'll tell you without unreasonable delay, as Minnesota law requires, and tell anyone else the law requires us to.
+11
+Your rights
+You can ask to see the personal information we hold about you, have it corrected, or have your account and its data deleted. Email 
+[email protected]
+ from the address on your account and we'll answer within 30 days. Whop keeps its own purchase records under its policy. If you're not happy with how we handle a request, you can complain to the Minnesota Attorney General's office, or to the privacy authority where you live.
+If you're in the EU or the UK:
+ we use your information because we need it to provide the service you signed up for, to keep it secure and stop abuse (our legitimate interest), and to meet legal duties. You can also object to a use, ask us to restrict it, ask for a copy in a format you can take elsewhere, and ask a person to look at any automatic decision about your account (section 3). Your information is processed in the United States.
+12
+Age
+Nous is for people 
+16
+ and older. If you believe someone younger has an account, tell us and we'll remove it.
+13
+Changes to this policy
+When we change this policy, we update the date at the top. For changes that matter, we'll tell members in the console before they take effect.
+14
+Contact
+Anything about your data or this policy: 
+[email protected]
+.
+Questions:
+[email protected]
+nous
+ous
+Frontier models behind one API key, for people who'd rather build than juggle providers.
+© 
+2026
+ Nous
+Product
+Models
+API
+Pricing
+Referrals
+Account
+Get started
+Sign in
+Console
+Status
+Company
+Terms
+Privacy
+Contact

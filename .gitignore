@@ -1,0 +1,28 @@
+# dependencies
+_tools/node_modules/
+gallery/node_modules/
+gallery/dist/
+
+# scratch / recordings / screenshots
+_tools/_video/
+_tools/*.png
+_tools/*.log
+_tools/*.out
+_tools/cdn/
+_tools/modules/
+_tools/modules-index.json
+_tools/pretty-report.json
+_tools/server.log
+_tools/download-debug.log
+_tools/_registry*.json
+_tools/_console-live.json
+_tools/_netlog-*.json
+_tools/_dom-hydrated.html
+_tools/_pageinfo.json
+
+# superseded first-pass build
+rebuilt/
+
+# python caches
+__pycache__/
+*.pyc

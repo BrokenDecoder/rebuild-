@@ -1,0 +1,13 @@
+// module 400124 — reconstructed from the shipped turbopack factory
+import { makeCtx, registerFactory } from "./__ctx.js";
+
+const __dyn = {
+};
+
+const __factory = (__out) => {
+  const ctx = makeCtx(400124, __out);
+  let e = ctx;
+{"use strict";var t=e.i(271645);let n=[{id:"terracotta",label:"Terracotta",swatch:"oklch(0.57 0.17 38)",swatchDark:"oklch(0.68 0.16 40)"},{id:"signal",label:"Signal",swatch:"oklch(0.54 0.165 132)",swatchDark:"oklch(0.89 0.2 124)"},{id:"graphite",label:"Graphite",swatch:"oklch(0.3 0 0)",swatchDark:"oklch(0.95 0 0)"},{id:"ember",label:"Ember",swatch:"oklch(0.575 0.19 40)",swatchDark:"oklch(0.7 0.18 42)"},{id:"amber",label:"Amber",swatch:"oklch(0.76 0.16 72)",swatchDark:"oklch(0.8 0.15 76)"},{id:"moss",label:"Moss",swatch:"oklch(0.54 0.13 150)",swatchDark:"oklch(0.74 0.15 152)"},{id:"teal",label:"Teal",swatch:"oklch(0.54 0.1 195)",swatchDark:"oklch(0.76 0.11 190)"},{id:"rose",label:"Rose",swatch:"oklch(0.58 0.2 12)",swatchDark:"oklch(0.72 0.17 10)"}],r=[{id:"neutral",label:"Neutral",hint:"Pure greys"},{id:"warm",label:"Warm",hint:"Paper and stone"},{id:"cool",label:"Cool",hint:"A hint of slate"}],a=[{id:"sharp",label:"Sharp"},{id:"default",label:"Default"},{id:"round",label:"Round"}],s={accent:"terracotta",tone:"warm",radius:"default",motion:"full"},i="nous-appearance",o=`(function(){try{var d=${JSON.stringify(s)};var s=JSON.parse(localStorage.getItem(${JSON.stringify(i)})||"{}");var e=document.documentElement;for(var k in d){e.setAttribute("data-"+k,typeof s[k]==="string"?s[k]:d[k])}}catch(_){}})()`,u={accent:n.map(e=>e.id),tone:r.map(e=>e.id),radius:a.map(e=>e.id),motion:["full","reduced"]};function l(e){let t={...s};if(!e||"object"!=typeof e)return t;for(let n of Object.keys(u)){let r=e[n];"string"==typeof r&&u[n].includes(r)&&(t[n]=r)}return t}function c(){try{return l(JSON.parse(localStorage.getItem(i)||"{}"))}catch{return s}}function d(e){try{e?localStorage.setItem(i,JSON.stringify(e)):localStorage.removeItem(i)}catch{}}function f(e){let t=document.documentElement;for(let[n,r]of Object.entries(e))t.setAttribute(`data-${n}`,r)}let m=new Set,h=null;function p(e){m.add(e);let t=t=>{(t.key===i||null===t.key)&&(f(h=c()),e())};return window.addEventListener("storage",t),()=>{m.delete(e),window.removeEventListener("storage",t)}}let v=()=>h??=c(),b=()=>s;e.s(["ACCENTS",0,n,"RADII",0,a,"TONES",0,r,"appearanceScript",0,o,"useAppearance",0,function(){let e=(0,t.useSyncExternalStore)(p,v,b);return{appearance:e,set:(0,t.useCallback)(e=>{f(h=l({...v(),...e})),d(h),m.forEach(e=>e())},[]),reset:(0,t.useCallback)(()=>{f(h=s),d(null),m.forEach(e=>e())},[])}}])}
+};
+
+registerFactory(400124, (__out) => __factory(__out));

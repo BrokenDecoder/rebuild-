@@ -1,0 +1,16 @@
+// module 686051 — reconstructed from the shipped turbopack factory
+import { makeCtx, registerFactory } from "./__ctx.js";
+
+const __dyn = {
+};
+
+const __factory = (__out) => {
+  const ctx = makeCtx(686051, __out);
+  let e = ctx, t = { exports: __out, id: 686051 }, r = __out;
+{"use strict";Object.defineProperty(r,"__esModule",{value:!0});var n={computeCacheBustingSearchParam:function(){return s},computeLegacyCacheBustingSearchParam:function(){return f}};for(var a in n)Object.defineProperty(r,a,{enumerable:!0,get:n[a]});let l=e.r(419921),u=new TextEncoder;function i(e){return void 0===e?"0":Array.isArray(e)?e.join(","):e}function o(e,t,r,n){return(void 0===e||"0"===e)&&void 0===t&&void 0===r&&void 0===n?null:[e??"0",i(t),i(r),i(n)].join(",")}async function c(e){var t=new Uint8Array(await globalThis.crypto.subtle.digest("SHA-256",u.encode(e))).subarray(0,12);let r="";for(let e=0;e<t.length;e++)r+=String.fromCharCode(t[e]);return btoa(r).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}async function s(e,t,r,n){let a=o(e,t,r,n);return null===a?"":c(a)}function f(e,t,r,n){let a=o(e,t,r,n);return null===a?"":(0,l.hexHash)(a)}}
+  if (t && t.exports !== undefined && t.exports !== __out) {
+    __out.__moduleExport = t.exports;
+  }
+};
+
+registerFactory(686051, (__out) => __factory(__out));
