@@ -3,7 +3,6 @@
   "framework": null,
   "buildCommand": null,
   "installCommand": null,
-  "outputDirectory": "runner",
   "cleanUrls": false,
   "trailingSlash": false,
   "headers": [

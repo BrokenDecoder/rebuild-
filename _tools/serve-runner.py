@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Serve the reconstructed runner: plain ESM modules, no bundler."""
+"""Serve the rebuilt site (repo root): plain ESM modules, no bundler."""
 import http.server, socketserver, sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent / "runner"
+ROOT = Path(__file__).resolve().parent.parent
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 5175
 
 MIME = {".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8",
@@ -44,5 +44,5 @@ class S(socketserver.ThreadingTCPServer):
     daemon_threads = True
 
 with S(("127.0.0.1", PORT), H) as s:
-    print(f"runner on http://127.0.0.1:{PORT}/", flush=True)
+    print(f"site on http://127.0.0.1:{PORT}/", flush=True)
     s.serve_forever()

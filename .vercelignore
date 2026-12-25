@@ -1,0 +1,10 @@
+# only the rebuilt site needs to ship
+_tools/
+mirror/
+pretty/
+rebuilt/
+site-extract/
+_next/
+gallery/
+_tools
+*.md

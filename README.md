@@ -5,8 +5,9 @@ Captured 2026-12-25. Public assets only: no login, no paywall, no probing.
 
 ## Deploy on Vercel
 
-The repo is ready to import as-is: `vercel.json` sets `outputDirectory` to `runner/`,
-with no build step. Push the repo, import it in Vercel, deploy.
+The repo is ready to import as-is. The site lives at the repo root (`index.html`,
+`boot.js`, `esm/`, `styles.css`, `assets/`, `voidy/`, `landing/`, `video/`), there is
+no build step, and `.vercelignore` keeps the archive folders out of the upload.
 
 Or from the CLI:
 
@@ -33,7 +34,10 @@ Open:
 ## What's here
 
 ```
-runner/            rebuilt page — the deployable site (boot.js, esm/, styles.css, voidy/, landing/, video/)
+index.html boot.js  the rebuilt page — the deployable site, served from the repo root
+esm/              221 modules + the small turbopack-compatible runtime + vendored lenis
+assets/ voidy/     fonts, icons, star data, textures, promo video
+landing/  video/   landing textures + the scroll recording
 mirror/            byte-exact mirror of the original front-end
 _next/  voidy/     original downloaded assets (also used by the mirror)
 pretty/            beautified copies of the 18 shipped chunks
@@ -48,11 +52,11 @@ The shipped Next.js/Turbopack bundle contains 221 module factories. `_tools/reex
 pulls each factory out of the chunks with a JS-aware scanner, and `_tools/emit-esm.py`
 emits one plain ES module per factory.
 
-`runner/esm/__ctx.js` reimplements turbopack's module context. Modules only register a
+`esm/__ctx.js` reimplements turbopack's module context. Modules only register a
 factory; nothing runs until something requires it. That lazy instantiation is what makes
 the cycles in the bundle (react, router internals) behave the way they do on the live site.
 
-`runner/boot.js` mounts the page's own `Voyage` component with the bundle's React 19 build.
+`boot.js` mounts the page's own `Voyage` component with the bundle's React 19 build.
 
 ## Fonts
 
@@ -62,7 +66,7 @@ same as the live page.
 
 ## Lenis
 
-Vendored `lenis@1.3.11` (`runner/esm/vendor/lenis.js`), started in `runner/boot.js`.
+Vendored `lenis@1.3.11` (`esm/vendor/lenis.js`), started in `boot.js`.
 The shipped page smooths scroll itself inside its render loop, so two marked patches in
 module 636682 make it read Lenis's smoothed position and send chapter jumps through Lenis.
 The unpatched factory is kept at `_tools/modules-patched/636682.original.js`.
